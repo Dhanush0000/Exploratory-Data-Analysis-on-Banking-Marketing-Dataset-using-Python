@@ -71,7 +71,9 @@ or open the Jupyter Notebook file.
 ## 📂 Project Structure
 
 |-- data/
+
 |-- eda_banking.ipynb
+
 |-- README.md
 
 
@@ -86,3 +88,4 @@ This EDA project demonstrates how exploratory analysis can reveal meaningful ins
 - Apply machine learning models to predict customer subscription.
 - Perform feature engineering for better predictions.
 - Use advanced visualizations (Seaborn/Plotly).
+
